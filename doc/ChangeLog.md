@@ -105,6 +105,11 @@ All notable changes to the project are documented in this file.
 
 - Fix #1393: allow more than one Wi-Fi station interface on a radio, as
   long as only one of them is enabled
+- Fix #1611: on a device with several switch chips, e.g., the Smartoptics
+  DCP-SC-28P, a frame forwarded from one chip to another was queued by
+  its priority number on the second chip, not by the traffic class
+  table.  With the default table that put background traffic ahead of
+  best effort
 - A user named like a built-in account or group, e.g., `wheel`, replaced
   it.  Such names are now rejected
 - The factory password hash in the VPD was readable by all users, not
