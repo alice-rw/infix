@@ -63,6 +63,8 @@ All notable changes to the project are documented in this file.
   - Hardware offloading support for traffic classes and shapers on Microchip
     LAN969x (Laguna) based products, like the Novarq Tactical-100
   - New CLI command `show qos`, and QoS state in `show interface NAME`
+  - New `get-statistics` action on a port's `qos`, reads the frames each
+    traffic class has sent.  `show interface NAME` lists them
   - The operational datastore reports the QoS settings each port runs,
     and what the port can offload
   - The `algorithm` of a traffic class is now an `infix-qos` identity, limited
